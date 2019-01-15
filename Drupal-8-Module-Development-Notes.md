@@ -15,5 +15,7 @@
 * [Text Editor API](https://www.drupal.org/docs/8/api/text-editor-api)
 * [Introduction to Form API](https://www.drupal.org/docs/8/api/form-api/introduction-to-form-api)
 
-## Drupal Image Plugin Modifications
-* 
+## Drupal Image Plugin Issues
+
+### Allow `title` attribute in `img` element
+
