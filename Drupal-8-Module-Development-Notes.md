@@ -2,9 +2,9 @@
 
 | Plug-in/Feature  | Status  | Issues  | 
 |---|---|---|
-| Header/Paragraph  |   |   | 
-| Inline Styles Combo  |   |   |  
-| A11yFirst Help  |   |   |   
-| A11yFirst Help  |   |   |   
-| A11yFirst Help  |   |   |   
-| A11First Skin CSS |   |   | 
+| Header/Paragraph  | Complete  | A11yFirst skin issues  | 
+| Inline Styles Combo  |  Complete  | A11yFirst skin issues  |  
+| A11yFirst Help  |  Complete  | A11yFirst skin issues  | 
+| A11yLink  | development  | Need to understand Drupal integration issues  |   
+| A11yHelp  | development  | Need to understand Drupal integration issues  |   
+| A11First Skin CSS | development  | Need to write code to test [Drupal 8 CKEditor API ](https://www.drupal.org/docs/8/api/ckeditor-api/overview) | 
