@@ -12,4 +12,5 @@
 ## Drupal 8 Development Resources
 
 * [CKEditor API Overview](https://www.drupal.org/docs/8/api/ckeditor-api/overview)
+* [Text Editor API](https://www.drupal.org/docs/8/api/text-editor-api)
 * [Introduction to Form API](https://www.drupal.org/docs/8/api/form-api/introduction-to-form-api)
