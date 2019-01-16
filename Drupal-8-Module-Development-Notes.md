@@ -19,3 +19,7 @@
 ## Drupal Image Plugin Issues
 
 ### Allow `title` attribute in `img` element
+
+1. need to edit allowed content in these files for title attribute not to be filtered out
+    * `core/profiles/demo_umami/config/install/filter.format.basic_html.yml`
+    * `core/profiles/standard/config/install/filter.format.basic_html.yml`
