@@ -14,8 +14,8 @@
 * [CKEditor API Overview](https://www.drupal.org/docs/8/api/ckeditor-api/overview)
 * [Text Editor API](https://www.drupal.org/docs/8/api/text-editor-api)
 * [Introduction to Form API](https://www.drupal.org/docs/8/api/form-api/introduction-to-form-api)
+* [Using ES6 in Drupal development](https://www.drupal.org/node/2815083)
 
 ## Drupal Image Plugin Issues
 
 ### Allow `title` attribute in `img` element
-
