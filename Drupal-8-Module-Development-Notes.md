@@ -20,7 +20,7 @@
 
 ### Allow `title` attribute in `img` element
 
-1. need to edit `allowed_html` property in the following files for `title` attribute **not** to be filtered out:
-    * `core/profiles/demo_umami/config/install/filter.format.basic_html.yml`
-    * `core/profiles/standard/config/install/filter.format.basic_html.yml`
-    * `core/modules/system/tests/src/Functional/Update/FilterHtmlUpdateTest.php`
+1. need to edit the properties in the following files for `title` attribute **not** to be filtered out:
+    * `allowed_html` property in `core/profiles/demo_umami/config/install/filter.format.basic_html.yml`
+    * `allowed_html` property in`core/profiles/standard/config/install/filter.format.basic_html.yml`
+    * `basic_html` property in`core/modules/system/tests/src/Functional/Update/FilterHtmlUpdateTest.php`
