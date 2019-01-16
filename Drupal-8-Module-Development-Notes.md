@@ -24,3 +24,4 @@
     * `allowed_html` property in `core/profiles/demo_umami/config/install/filter.format.basic_html.yml`
     * `allowed_html` property in`core/profiles/standard/config/install/filter.format.basic_html.yml`
     * `basic_html` property in`core/modules/system/tests/src/Functional/Update/FilterHtmlUpdateTest.php`
+1. Need to add `title` information to widget.data for image element in `core/assets/vendor/ckeditor/ckeditor.js` file based on the changes we did for a11yfirst image plugin.
